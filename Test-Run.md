@@ -1,4 +1,3 @@
-## Test Run
 #### Help
 ```
 MiniDB> help;
