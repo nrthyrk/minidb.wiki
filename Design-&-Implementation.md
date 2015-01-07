@@ -1,5 +1,7 @@
 There are 6 main modules in this database engine: Interpreter, API, Record Manager, Index Manager, Catalog Manager and Buffer Manager.
 
+![Structure](https://cloud.githubusercontent.com/assets/2714382/5652816/69e8bc6a-9682-11e4-9357-3c7d5f175be2.png)
+
 #### Interpreter
 The function of this module is to interprate and execute SQL statements. Everytime the interpreter receives a SQL statement; it formats the SQL statement, constructs a SQL statement object, and passes this object to the appropriate function in API. If it detects an incorrect syntax, it will throw a syntax error exception.
 There are the following main classes in this module:
