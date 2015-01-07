@@ -1,4 +1,3 @@
-## Design & Implementation
 There are 6 main modules in this database engine: Interpreter, API, Record Manager, Index Manager, Catalog Manager and Buffer Manager.
 
 #### Interpreter
